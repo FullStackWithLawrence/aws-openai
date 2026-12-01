@@ -17,4 +17,4 @@ openai==3.41.0
 pydantic==2.14.2
 pydantic-settings==2.16.2
 python-dotenv==1.2.4
-python-hcl2==8.1.4
+python-hcl2==8.2.0

@@ -14,7 +14,7 @@ openai==3.60.0
 
 # general requirements
 # --------------------------
-pydantic==2.14.2
+pydantic==2.14.4
 pydantic-settings==2.16.3
 python-dotenv==1.2.4
 python-hcl2==8.2.0
